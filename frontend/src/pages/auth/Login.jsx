@@ -102,16 +102,7 @@ const Login = () => {
                     </p>
                 </div>
 
-                <div className="demo-credentials">
-                    <p className="demo-title">Demo Credentials:</p>
-                    <div className="demo-grid">
-                        <div>
-                            <strong>Admin:</strong><br />
-                            admin@viployalty.com<br />
-                            Admin@123456
-                        </div>
-                    </div>
-                </div>
+
             </div>
         </div>
     );
