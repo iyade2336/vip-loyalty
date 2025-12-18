@@ -1,0 +1,19 @@
+# تعليمات Frontend .env
+
+بعد نشر Backend على Render، افتح هذا الملف وعدّل:
+
+```
+VITE_API_URL=https://YOUR-BACKEND-URL.onrender.com/api
+```
+
+استبدل YOUR-BACKEND-URL بالـ URL الحقيقي من Render
+
+مثال:
+```
+VITE_API_URL=https://vip-loyalty-api-abc.onrender.com/api
+```
+
+ثم أعد تشغيل Frontend:
+```
+npm run dev
+```
